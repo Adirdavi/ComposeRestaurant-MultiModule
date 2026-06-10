@@ -3,7 +3,10 @@
 A multi-module Android project featuring two applications (a **Customer App** and a **Restaurant Manager App**) sharing a unified codebase through a **Common Library Module**. Designed with a premium theme, modern architecture, and robust business constraints.
 
 ---
+# Video
+https://github.com/user-attachments/assets/ef5f0cb6-9854-4ad8-97f1-8f6ef0090f4b
 
+----
 
 ### Modules:
 1. **`:common` (Android Library)**: Contains the abstract `BaseRestaurantActivity` which manages shared states (in-memory menu and orders) and theme definitions. Includes data models (`MenuItem`, `Ingredient`, `Order`, `OrderItem`, `OrderStatus`) and the styling configuration.
