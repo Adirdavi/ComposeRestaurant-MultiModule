@@ -4,41 +4,6 @@ A multi-module Android project featuring two applications (a **Customer App** an
 
 ---
 
-## 🏗️ Architecture & Project Structure
-
-The project is structured as a multi-module Gradle project to maximize code reuse:
-
-```mermaid
-graph TD
-    subgraph "common module (Library)"
-        BA["BaseRestaurantActivity\n(abstract)"]
-        MI["MenuItem"]
-        OR["Order / OrderItem"]
-        OS["OrderStatus"]
-        TH["RestaurantTheme"]
-    end
-    
-    subgraph "restaurant app"
-        RA["RestaurantActivity"]
-        MS["MenuManagementScreen"]
-        OMS["OrderManagementScreen"]
-        SS["StatisticsScreen"]
-    end
-    
-    subgraph "customer app"
-        CA["CustomerActivity"]
-        MB["MenuBrowseScreen"]
-        PO["PlaceOrderScreen"]
-        OT["OrderTrackingScreen"]
-    end
-    
-    RA -->|extends| BA
-    CA -->|extends| BA
-    RA --> MI
-    RA --> OR
-    CA --> MI
-    CA --> OR
-```
 
 ### Modules:
 1. **`:common` (Android Library)**: Contains the abstract `BaseRestaurantActivity` which manages shared states (in-memory menu and orders) and theme definitions. Includes data models (`MenuItem`, `Ingredient`, `Order`, `OrderItem`, `OrderStatus`) and the styling configuration.
