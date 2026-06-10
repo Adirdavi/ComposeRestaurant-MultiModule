@@ -1,0 +1,31 @@
+# Built artifacts
+build/
+bin/
+gen/
+out/
+app/build/
+common/build/
+customer/build/
+restaurant/build/
+
+# Gradle
+.gradle/
+.kotlin/
+.vscode/
+
+# IDEs and editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.metadata/
+
+# Local configuration
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
